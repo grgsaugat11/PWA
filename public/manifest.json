@@ -1,6 +1,6 @@
 {
-  "name": "PWA Application",
-  "short_name": "pwa",
+  "name": "Ghost Of Sekiro",
+  "short_name": "GOS",
   "theme_color": "#00ff00",
   "background_color": "#ffffff",
   "display": "standalone",
